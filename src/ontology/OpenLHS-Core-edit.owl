@@ -53,6 +53,7 @@ Declaration(Class(obo:OpenLHS-Core_0000056))
 Declaration(Class(obo:OpenLHS-Core_0000057))
 Declaration(Class(obo:OpenLHS-Core_0000060))
 Declaration(Class(obo:OpenLHS-Core_0000065))
+Declaration(Class(obo:OpenLHS-Core_0000081))
 Declaration(ObjectProperty(obo:OBI_0000293))
 Declaration(ObjectProperty(obo:OpenLHS-Core_0000001))
 Declaration(ObjectProperty(obo:OpenLHS-Core_0000004))
@@ -199,10 +200,10 @@ ObjectPropertyRange(obo:OpenLHS-Core_0000071 obo:BFO_0000015)
 
 # Object Property: obo:OpenLHS-Core_0000080 (custodian of)
 
-AnnotationAssertion(obo:IAO_0000115 obo:OpenLHS-Core_0000080 "x is custodian of y means that x is an independent continuant (typically an agent, person, or organization) and y is a continuant such that x is positioned (by assignment, charter, or convention) to carry out or regulate processes that preserve, maintain, control access to, or account for y, without necessarily holding title to y."@en)
+AnnotationAssertion(obo:IAO_0000115 obo:OpenLHS-Core_0000080 "x is custodian of y means that x is a material entity (specifically an agent or organization) and y is a material entity or generically dependent continuant such that x bears a custodian role with respect to y."@en)
 AnnotationAssertion(rdfs:label obo:OpenLHS-Core_0000080 "custodian of"@en)
-ObjectPropertyDomain(obo:OpenLHS-Core_0000080 obo:BFO_0000004)
-ObjectPropertyRange(obo:OpenLHS-Core_0000080 obo:BFO_0000002)
+ObjectPropertyDomain(obo:OpenLHS-Core_0000080 obo:BFO_0000040)
+ObjectPropertyRange(obo:OpenLHS-Core_0000080 ObjectUnionOf(obo:BFO_0000031 obo:BFO_0000040))
 
 
 
@@ -432,7 +433,7 @@ SubClassOf(obo:OpenLHS-Core_0000053 obo:OpenLHS-Core_0000051)
 # Class: obo:OpenLHS-Core_0000054 (specified value)
 
 AnnotationAssertion(obo:IAO_0000112 obo:OpenLHS-Core_0000054 "4 Km"@en)
-AnnotationAssertion(obo:OpenLHS-Core_0000061 obo:OpenLHS-Core_0000054 "An information content entity whose structure and content follow a template."@en)
+AnnotationAssertion(obo:OpenLHS-Core_0000061 obo:OpenLHS-Core_0000054 "An information content entity that includes a value from a specified set of possible values (e.g. a classification scheme or  a quantitative set)."@en)
 AnnotationAssertion(rdfs:label obo:OpenLHS-Core_0000054 "specified value"@en)
 SubClassOf(obo:OpenLHS-Core_0000054 obo:IAO_0000030)
 
@@ -467,6 +468,13 @@ AnnotationAssertion(obo:IAO_0000115 obo:OpenLHS-Core_0000065 "An information con
 AnnotationAssertion(obo:OpenLHS-Core_0000062 obo:OpenLHS-Core_0000065 "An information content entity that denotes a one-dimension temporal region."@en)
 AnnotationAssertion(rdfs:label obo:OpenLHS-Core_0000065 "temporal information"@en)
 EquivalentClasses(obo:OpenLHS-Core_0000065 ObjectIntersectionOf(obo:IAO_0000030 ObjectExactCardinality(1 obo:IAO_0000219 obo:BFO_0000008)))
+
+# Class: obo:OpenLHS-Core_0000081 (custodian role)
+
+AnnotationAssertion(obo:IAO_0000115 obo:OpenLHS-Core_0000081 "A role that inheres in a material entity, is externally grounded in a legal, institutional, or social act or directive assigning responsibility for a particular material entity or generically dependent continuant, and, when realized, is manifested in processes of safekeeping, protection, and accountable oversight of that entity."@en)
+AnnotationAssertion(obo:IAO_0000116 obo:OpenLHS-Core_0000081 "Custodian role is meant to be broad enough to allow different kind of custodianship, such as child custodian, speciment custodian or information custodian for example. Ranges of child roles will differ: material entity for speciment custodian, GDC for information custodian, Homo sapiens (of equivalent class for a child/minor) for child custodian."@en)
+AnnotationAssertion(rdfs:label obo:OpenLHS-Core_0000081 "custodian role"@en)
+SubClassOf(obo:OpenLHS-Core_0000081 obo:BFO_0000023)
 
 # Class: obo:SEPIO_0000187 (confidence level)
 

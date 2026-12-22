@@ -34,3 +34,4 @@ OpenLHS-Core_0000056,unit qualified scalar specified value,
 OpenLHS-Core_0000057,unit,
 OpenLHS-Core_0000060,pathological condition,"An entity that is a disorder, a disease or a pathological bodily process"
 OpenLHS-Core_0000065,temporal information,An information content entity that denotes a one-dimension temporal region.
+OpenLHS-Core_0000081,custodian role,"A role that inheres in a material entity, is externally grounded in a legal, institutional, or social act or directive assigning responsibility for a particular material entity or generically dependent continuant, and, when realized, is manifested in processes of safekeeping, protection, and accountable oversight of that entity."
