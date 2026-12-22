@@ -8,9 +8,11 @@ WARN	missing_definition	SEPIO:0000187	IAO:0000115
 WARN	missing_definition	description	IAO:0000115	
 WARN	missing_definition	license	IAO:0000115	
 WARN	missing_definition	title	IAO:0000115	
+WARN	missing_definition	agent_old	IAO:0000115	
 INFO	lowercase_definition	service delivery	IAO:0000115	"- A planned process that aims at fulfilling the commitments of a service agreement.
 
 - A planned process that is maximally directed by a service agreement specification.@en"
+INFO	lowercase_definition	custodian of	IAO:0000115	x is custodian of y means that x is an independent continuant (typically an agent, person, or organization) and y is a continuant such that x is positioned (by assignment, charter, or convention) to carry out or regulate processes that preserve, maintain, control access to, or account for y, without necessarily holding title to y.@en
 INFO	missing_superclass	informational filler	rdfs:subClassOf	
 INFO	missing_superclass	service delivery	rdfs:subClassOf	
 INFO	missing_superclass	temporal information	rdfs:subClassOf	
