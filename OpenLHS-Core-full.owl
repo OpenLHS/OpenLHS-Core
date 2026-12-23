@@ -18,11 +18,11 @@
      xmlns:oboInOwl="http://www.geneontology.org/formats/oboInOwl#"
      xmlns:CommonCoreOntologies="http://www.ontologyrepository.com/CommonCoreOntologies/">
     <owl:Ontology rdf:about="http://purl.obolibrary.org/obo/OpenLHS-Core/OpenLHS-Core-full.owl">
-        <owl:versionIRI rdf:resource="http://purl.obolibrary.org/obo/OpenLHS-Core/releases/2026-12-22/OpenLHS-Core-full.owl"/>
+        <owl:versionIRI rdf:resource="http://purl.obolibrary.org/obo/OpenLHS-Core/releases/2026-12-23/OpenLHS-Core-full.owl"/>
         <terms:description>None</terms:description>
         <terms:license rdf:resource="https://creativecommons.org/licenses/unspecified"/>
         <terms:title>OpenLHS Core Ontology</terms:title>
-        <owl:versionInfo>2026-12-22</owl:versionInfo>
+        <owl:versionInfo>2026-12-23</owl:versionInfo>
     </owl:Ontology>
     
 
@@ -974,6 +974,26 @@ every c that is a concretization of g specifically denotes r</obo:IAO_0000116>
         </rdfs:range>
         <obo:IAO_0000115 xml:lang="en">x is custodian of y means that x is a material entity (specifically an agent or organization) and y is a material entity or generically dependent continuant such that x bears a custodian role with respect to y.</obo:IAO_0000115>
         <rdfs:label xml:lang="en">custodian of</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/OpenLHS-Core_0000085 -->
+
+    <owl:ObjectProperty rdf:about="http://purl.obolibrary.org/obo/OpenLHS-Core_0000085">
+        <rdfs:subPropertyOf rdf:resource="http://purl.obolibrary.org/obo/BFO_0000051"/>
+        <obo:IAO_0000115 xml:lang="en">x has proper part y means that x has part y and there exists a z such that z is a part of x but not of y.</obo:IAO_0000115>
+        <rdfs:label xml:lang="en">has proper part</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/OpenLHS-Core_0000086 -->
+
+    <owl:ObjectProperty rdf:about="http://purl.obolibrary.org/obo/OpenLHS-Core_0000086">
+        <rdfs:subPropertyOf rdf:resource="http://purl.obolibrary.org/obo/BFO_0000050"/>
+        <obo:IAO_0000115 xml:lang="en">x is proper part of y means that x is part of y and there exists a z such that z is part of y but not of x.</obo:IAO_0000115>
+        <rdfs:label xml:lang="en">proper part of</rdfs:label>
     </owl:ObjectProperty>
     
 
