@@ -1,11 +1,13 @@
-IRI,value,def
-OpenLHS-Core_0000001,fills,
-OpenLHS-Core_0000004,is directed by,The inverse relations of directs
-OpenLHS-Core_0000005,is about an aspect of,A is about an aspect of B := A is about a specifically dependent continuant that inheres in B.
-OpenLHS-Core_0000007,directs,A directs B := A is a directive information entity that guides an agent in the execution of B.
-OpenLHS-Core_0000008,is filled by,The inverse relation of fills
-OpenLHS-Core_0000066,maximally directs,"A maximally directs B := A directs B, and B is compliant to A."
-OpenLHS-Core_0000067,is maximally directed by,The inverse relation of maximally directs.
-OpenLHS-Core_0000070,component of,The inverse relation of has component.
-OpenLHS-Core_0000071,component process of,The inverse relation of has component process.
-OpenLHS-Core_0000080,custodian of,x is custodian of y means that x is a material entity (specifically an agent or organization) and y is a material entity or generically dependent continuant such that x bears a custodian role with respect to y.
+label,IRI,definition
+component of,OpenLHS-Core_0000070,The inverse relation of has component.
+component process of,OpenLHS-Core_0000071,The inverse relation of has component process.
+custodian of,OpenLHS-Core_0000080,x is custodian of y means that x is a material entity (specifically an agent or organization) and y is a material entity or generically dependent continuant such that x bears a custodian role with respect to y.
+directs,OpenLHS-Core_0000007,A directs B := A is a directive information entity that guides an agent in the execution of B.
+fills,OpenLHS-Core_0000001,
+has proper part,OpenLHS-Core_0000085,x has proper part y means that x has part y and there exists a z such that z is a part of x but not of y.
+is about an aspect of,OpenLHS-Core_0000005,A is about an aspect of B := A is about a specifically dependent continuant that inheres in B.
+is directed by,OpenLHS-Core_0000004,The inverse relations of directs
+is filled by,OpenLHS-Core_0000008,The inverse relation of fills
+is maximally directed by,OpenLHS-Core_0000067,The inverse relation of maximally directs.
+maximally directs,OpenLHS-Core_0000066,"A maximally directs B := A directs B, and B is compliant to A."
+proper part of,OpenLHS-Core_0000086,x is proper part of y means that x is part of y and there exists a z such that z is part of y but not of x.

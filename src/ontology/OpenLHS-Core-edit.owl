@@ -65,6 +65,8 @@ Declaration(ObjectProperty(obo:OpenLHS-Core_0000067))
 Declaration(ObjectProperty(obo:OpenLHS-Core_0000070))
 Declaration(ObjectProperty(obo:OpenLHS-Core_0000071))
 Declaration(ObjectProperty(obo:OpenLHS-Core_0000080))
+Declaration(ObjectProperty(obo:OpenLHS-Core_0000085))
+Declaration(ObjectProperty(obo:OpenLHS-Core_0000086))
 Declaration(AnnotationProperty(obo:OpenLHS-Core_0000061))
 Declaration(AnnotationProperty(obo:OpenLHS-Core_0000062))
 Declaration(AnnotationProperty(obo:OpenLHS-Core_0000063))
@@ -204,6 +206,18 @@ AnnotationAssertion(obo:IAO_0000115 obo:OpenLHS-Core_0000080 "x is custodian of 
 AnnotationAssertion(rdfs:label obo:OpenLHS-Core_0000080 "custodian of"@en)
 ObjectPropertyDomain(obo:OpenLHS-Core_0000080 obo:BFO_0000040)
 ObjectPropertyRange(obo:OpenLHS-Core_0000080 ObjectUnionOf(obo:BFO_0000031 obo:BFO_0000040))
+
+# Object Property: obo:OpenLHS-Core_0000085 (has proper part)
+
+AnnotationAssertion(obo:IAO_0000115 obo:OpenLHS-Core_0000085 "x has proper part y means that x has part y and there exists a z such that z is a part of x but not of y."@en)
+AnnotationAssertion(rdfs:label obo:OpenLHS-Core_0000085 "has proper part"@en)
+SubObjectPropertyOf(obo:OpenLHS-Core_0000085 obo:BFO_0000051)
+
+# Object Property: obo:OpenLHS-Core_0000086 (proper part of)
+
+AnnotationAssertion(obo:IAO_0000115 obo:OpenLHS-Core_0000086 "x is proper part of y means that x is part of y and there exists a z such that z is part of y but not of x."@en)
+AnnotationAssertion(rdfs:label obo:OpenLHS-Core_0000086 "proper part of"@en)
+SubObjectPropertyOf(obo:OpenLHS-Core_0000086 obo:BFO_0000050)
 
 
 

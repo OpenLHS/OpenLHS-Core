@@ -13,6 +13,8 @@ INFO	lowercase_definition	service delivery	IAO:0000115	"- A planned process that
 
 - A planned process that is maximally directed by a service agreement specification.@en"
 INFO	lowercase_definition	custodian of	IAO:0000115	x is custodian of y means that x is a material entity (specifically an agent or organization) and y is a material entity or generically dependent continuant such that x bears a custodian role with respect to y.@en
+INFO	lowercase_definition	has proper part	IAO:0000115	x has proper part y means that x has part y and there exists a z such that z is a part of x but not of y.@en
+INFO	lowercase_definition	proper part of	IAO:0000115	x is proper part of y means that x is part of y and there exists a z such that z is part of y but not of x.@en
 INFO	missing_superclass	informational filler	rdfs:subClassOf	
 INFO	missing_superclass	service delivery	rdfs:subClassOf	
 INFO	missing_superclass	temporal information	rdfs:subClassOf	
